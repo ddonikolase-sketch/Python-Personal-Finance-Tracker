@@ -1,0 +1,5 @@
+type,description,amount
+Opening,Starting balance,1000.00
+Income,Paycheck,500.00
+Expense,Groceries,150.00
+Expense,Transportation,100.00

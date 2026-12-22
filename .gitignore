@@ -1,0 +1,5 @@
+transactions.csv
+finance_tracker_v*.py
+__pycache__/
+*.pyc
+.venv/
